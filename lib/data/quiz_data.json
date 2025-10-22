@@ -1,0 +1,24 @@
+{
+  "questions": [
+    {
+      "id": "ce9094ef-c3db-4037-8b2a-5c1f154ea3ef",
+      "title": "2+2",
+      "choices": ["1", "4", "5"],
+      "goodChoice": "4",
+      "score": 50
+    },
+    {
+      "id": "a3a7b970-1aab-438e-a393-de902d26bbfc",
+      "title": "2*2",
+      "choices": ["1", "4", "5"],
+      "goodChoice": "4",
+      "score": 50
+    }
+  ],
+  "players": [
+    { "name": "h", "score": 1, "percentageScore": 1 },
+    { "name": "he", "score": 100, "percentageScore": 100 },
+    { "name": "him", "score": 50, "percentageScore": 50 },
+    { "name": "hi", "score": 100, "percentageScore": 100 }
+  ]
+}
